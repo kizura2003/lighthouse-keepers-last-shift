@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lighthouse Keeper's Last Shift</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main id="stage" aria-label="The Lighthouse Keeper's Last Shift, a point and click adventure">
+  <div id="scene" role="img" aria-label="Painted scene"></div>
+  <div id="mara" aria-hidden="true"></div>
+  <div id="hotspots"></div>
+  <div id="hoverLabel" hidden></div>
+
+  <header id="hud">
+    <div id="titleCard">
+      <h1>The Lighthouse Keeper's<br><span>Last Shift</span></h1>
+      <p id="objective">Objective: get inside the cottage before the storm hits.</p>
+    </div>
+    <div id="hudButtons">
+      <button id="hintBtn" type="button" title="Show usable hotspots (H)">✦ Hotspots</button>
+      <button id="soundBtn" type="button" title="Toggle sound">♪ Sound off</button>
+      <button id="restartBtn" type="button" title="Start again">↺ Restart</button>
+    </div>
+  </header>
+
+  <section id="dialogue" aria-live="polite">
+    <div id="portrait" aria-hidden="true"></div>
+    <div id="dialogueText">
+      <strong id="speaker">Mara, keeper of Gullrock Light</strong>
+      <p id="line">One last shift, then the mainland ferry at dawn. I only have to keep the lamp lit through the storm.</p>
+    </div>
+    <div id="verbHint">Click a glowing place to walk there and use it · Right-click to look · Select an item, then click where to use it</div>
+  </section>
+
+  <nav id="inventoryBar" aria-label="Inventory">
+    <span id="inventoryTitle">Satchel</span>
+    <div id="inventory"></div>
+    <span id="selectedLabel"></span>
+  </nav>
+
+  <div id="ending" hidden>
+    <div id="endingCard">
+      <p class="endingKicker">GULLROCK LIGHT · DAWN</p>
+      <h2>The ship turns for home.</h2>
+      <p id="endingText">All night the beam swept the black water, and at first light the
+      <em>Petrel</em> slid past the reef with her crew waving from the rail.
+      Mara hung up her oilskin coat, signed the logbook one final time, and walked down to the ferry.</p>
+      <p id="endingStats"></p>
+      <button id="playAgainBtn" type="button">Play the last shift again</button>
+    </div>
+  </div>
+</main>
+<script type="module" src="./game.js"></script>
+</body>
+</html>
